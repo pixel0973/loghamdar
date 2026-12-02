@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "daubauto",
+  "version": "${version}",
+  "name": "Daub Auto",
+  "description": "Client-side PNG assistant for the Daub easel painting plugin.",
+  "authors": ["DaubAuto"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.daubauto.client.DaubAutoClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "26.2",
+    "fabric-api": "*",
+    "java": ">=25"
+  }
+}
